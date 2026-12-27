@@ -57,7 +57,7 @@ Simulink/SimEvents are additionally required if you want to inspect or reproduce
 ## 2. Clone the repository
 
 ```bash
-git clone https://github.com/Yash4305d-y/SIH-26038_Sweet_Syntax.git
+git clone https://github.com/yashvkalyani/SIH-26038_Sweet_Syntax.git
 cd SIH-26038_Sweet_Syntax
 ```
 
